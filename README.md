@@ -32,23 +32,33 @@ I enjoy understanding how things work under the hood, designing reliable archite
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=ts,js,go,python,cpp](https://skillicons.dev/icons?i=ts,js,go,python,cpp)" alt="Programming Languages"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,go,python,cpp" alt="Programming Languages"/>
+</p>
 
 **Frontend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css](https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css)" alt="Frontend Technologies"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css" alt="Frontend Technologies"/>
+</p>
 
 **Backend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs](https://skillicons.dev/icons?i=nodejs,express,nestjs)" alt="Backend Technologies"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" alt="Backend Technologies"/>
+</p>
 
 **Databases & Messaging**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq)" alt="Databases and Messaging"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq" alt="Databases and Messaging"/>
+</p>
 
 **DevOps & Infrastructure**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,nginx,git,github,gitlab](https://skillicons.dev/icons?i=linux,docker,nginx,git,github,gitlab)" alt="DevOps Technologies"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git,github,gitlab" alt="DevOps Technologies"/>
+</p>
 
 **Other Technologies**
 
