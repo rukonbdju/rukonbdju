@@ -129,16 +129,21 @@ Key areas of contribution:
 
 ### 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rukonbdju&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rukonbdju\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rukonbdju&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rukonbdju\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rukonbdju&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rukonbdju&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=rukonbdju&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=rukonbdju\&theme=transparent\&hide_border=true)" alt="GitHub Streak"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rukonbdju&theme=transparent&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=rukonbdju&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=rukonbdju\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rukonbdju&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving — one commit at a time.\</i>
-\</p>
+<p align="center">
+  <i>Building, learning, and improving — one commit at a time.</i>
+</p>
