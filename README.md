@@ -12,17 +12,7 @@ I enjoy understanding how things work under the hood, designing reliable archite
 
 ### 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/rukonbd](https://linkedin.com/in/rukonbd)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:rukonbd.dev\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="[https://wa.me/8801902445096](https://wa.me/8801902445096)">
-&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>
-&#x20; \</a>
-\</p>
+<p align="left">   <a href="https://linkedin.com/in/rukonbd" target="_blank">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:rukonbd.dev@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>   <a href="https://wa.me/8801902445096" target="_blank">     <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>   </a> </p>
 
 ---
 
